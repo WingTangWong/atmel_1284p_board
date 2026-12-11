@@ -2,6 +2,8 @@
 
 **ATmega1284P-AU / MightyCore Standard / 16 MHz / 5 V**
 
+**Navigation:** [Project home](../../README.md) · [Examples](../../examples/README.md) · [Libraries](../../libraries/README.md) · [Documents](../../documents/README.md) · [Discussion report](../../Forge1284-Discussion-Report.md)
+
 Open `Forge1284.kicad_pro` in KiCad 10 after extracting the complete directory. The schematic, PCB, symbols, footprints and STEP models use project-relative paths. The PDF is the full schematic. The top view in `Assembly/Top.png` is the pin reference with the USB-C port at left.
 
 This is an unbuilt prototype. The exported board passed KiCad 10.0.8 ERC, DRC, and board-to-schematic parity. Calculated timing and rendered models still need confirmation on a physical assembly.
@@ -48,7 +50,7 @@ The table reads left to right with J1 at the left. Each group has four contacts 
 
 ## Fabrication and assembly
 
-- 78.00 × 46.64 mm outline, 1.60 mm FR-4, four copper layers in order F.Cu, GND, +5 V, B.Cu. Four 3.2 mm mounting cutouts are routed on Edge.Cuts, each 4 mm from adjacent edges. The USB shell projects about 1.2 mm beyond the board.
+- 78.00 × 46.64 mm nominal outline, 1.60 mm FR-4, four copper layers in order F.Cu, GND, +5 V, B.Cu. The Gerber job file reports a 78.05 × 46.69 mm board bounding size; reconcile the 0.05 mm per-axis difference against Edge.Cuts before fabrication. Four 3.2 mm mounting cutouts are routed on Edge.Cuts, each 4 mm from adjacent edges. The USB shell projects about 1.2 mm beyond the board.
 - The fabrication ZIP has four copper plots, masks, legends, top paste, profile, job file and separate plated and nonplated Excellon files. Drill, placement and Gerber origins are the lower-left corner. Plated USB slots must be milled as slots.
 - `Assembly/BOM.csv` covers all 51 placements. U1 is the photographed TQFP-44. The other 50 placements use 20 SKUs from the JLCPCB inventory report dated 2026-09-12. Stock counts are those recorded on that date. No separate CH340C daughterboard is required.
 - `Assembly/SMT-BOM.csv` and `Assembly/SMT-CPL.csv` form a matched pair for the 42 stocked SMT placements. Reserve U1 and eight through-hole sockets J3–J10 for hand assembly. U1 has paste openings on the full stencil. Leave those openings unprinted if fitting it later. `Positions.csv` is the complete KiCad placement export. `Placement.pdf` locates references. `MightyCore-Standard.csv` lists every Arduino pin and its TQFP contact.
