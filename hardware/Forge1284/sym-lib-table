@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "Forge1284")(type "KiCad")(uri "${KIPRJMOD}/Forge1284.kicad_sym")(options "")(descr "Forge1284 board components"))
+)

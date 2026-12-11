@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "Forge1284")(type "KiCad")(uri "${KIPRJMOD}/Forge1284.pretty")(options "")(descr "Board-specific land patterns"))
+)

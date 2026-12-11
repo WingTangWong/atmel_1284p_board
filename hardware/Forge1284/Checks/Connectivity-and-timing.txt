@@ -1,0 +1,52 @@
+FORGE 1284    /    REV A    /    KiCad XML netlist check
+The node lists below are exact. A third attached device on any reserved bus line would fail this check.
+
+PASS  ISP_MOSI    U1.1   J2.4
+PASS  ISP_MISO    U1.2   J2.1
+PASS  ISP_SCK    U1.3   J2.3
+PASS  VTREF    J2.2   R14.2
+PASS  ISP_RST_N    J2.5   Q3.1   R12.2
+PASS  ISP_INV    Q3.3   R13.2   Q4.1
+PASS  DTR_N    U2.13   R7.2   Q1.1
+PASS  EDGE    Q1.3   R8.2   R9.1
+PASS  TRIG    R9.2   C10.1
+PASS  PULSE    C10.2   R10.1   Q2.1   D3.1
+PASS  RESET_N    U1.4   R11.2   D4.2   SW1.1   Q2.3   Q4.3
+PASS  BR_TX    U2.2   R5.1
+PASS  RXD0    R5.2   U1.9
+PASS  BR_RX    U2.3   R6.1
+PASS  TXD0    R6.2   U1.10
+PASS  USB_DP    J1.A6   J1.B6   D1.1   U2.5
+PASS  USB_DM    J1.A7   J1.B7   D2.1   U2.6
+PASS  V3    U2.4   C9.1
+PASS  CC1    J1.A5   R1.1
+PASS  CC1_R    R1.2   R2.1
+PASS  CC2    J1.B5   R3.1
+PASS  CC2_R    R3.2   R4.1
+PASS  AVCC    U1.27   FB1.2   C4.1
+PASS  AREF    U1.29   C5.1
+PASS  XTAL2    U1.7   X1.1   C7.1
+PASS  XTAL1    U1.8   X1.3   C6.1
+
+PASS  Supply, bypass, clamp orientation and pull resistor endpoints
+PASS  199 symbol pins on 51 parts, including 9 deliberately unused pins
+PASS  D0 through D31 verified against Standard mapping, 8 analog aliases and 27 independent expansion pins
+PASS  20 inventory SKUs cover 50 placements, plus the photographed MCU. 42 stock SMT placements and 9 hand placements.
+
+Electrical estimates   /   calculations only
+
+CC1    4.70 kOhm + 330 ohm = 5030 ohm nominal, 4979.7 to 5080.3 ohm at 1%.
+CC2    4.70 kOhm + 330 ohm = 5030 ohm nominal, 4979.7 to 5080.3 ohm at 1%.
+At 5.0 V and Rp = 56k, 22k or 10k the active CC current is 81.9, 185.0, 332.7 microamps respectively.
+The AVR datasheet Table 29-7 specifies a 2.5 us minimum external RESET assertion.
+DTR# falling edge model assumes Q1 opens from a low drain, a fully recovered C10, and a high-impedance Q2 gate.
+Vgate(0+) = VCC * R10 / (R8 + R9 + R10).  Tau = (R8 + R9 + R10) * C10.
+The RC estimate describes Q2 gate drive, separate from measured RESET timing.
+Initial gate voltage (V)         4.374 ... 5.108
+Time constant (ms)               4.306 ... 5.369
+Time above 3.5 V (ms)            0.960 ... 2.029
+Time above 2.5 V (ms)            2.410 ... 3.835
+Time above 1.0 V (ms)            6.357 ... 8.754
+Sweep assumptions include 4.5 to 5.25 V, 1% resistors and 10% C10. Gate threshold at a test current cannot establish reset duration. Excludes ceramic DC bias, MOSFET curves, trace loading and temperature.
+Q3 and Q4 form a separate noninverting ISP reset path. With ISP high, Q3 pulls the Q4 gate low. Q2 remains free to pull RESET low.
+Bench measurements and firmware upload trials are pending.

@@ -1,0 +1,2060 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Forge1284.kicad_sch</source>
+    <date>2026-12-10T22:47:13</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Forge1284   |   AVR development board</title>
+        <company>ATmega1284P-AU   /   CH340C</company>
+        <rev>A</rev>
+        <date>2026-12-10</date>
+        <source>Forge1284.kicad_sch</source>
+        <comment number="1" value="USB-C power and UART0 programming   /   Separate ISP"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b55f86cb-94f9-58fd-9a74-444cf2f918e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65962d8d-cae8-580c-beca-4bd5e8e7454a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75e5a1b7-e551-536a-93aa-eaf2d836605a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc1d9c39-b97e-506c-9b84-0fc4cfb33199</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47f8d3f5-56e0-5e70-9049-cfb01802d094</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>12p</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C38523</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C38523"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b7b47c1-070e-56c4-93f6-af2774cd5781</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>12p</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C38523</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C38523"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1fad6ac-5275-5fde-b607-a71857f9ea7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5dacf416-211f-5ba4-8d93-89b8aff926ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b281da1-6cc4-57ac-85be-a0d063907d1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_H" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>388e235f-49e0-51da-a542-b598447effe8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>10u</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96be124a-d89c-56f5-a82b-b27fb8875928</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>10u</value>
+      <footprint>Forge1284:C_0603_1608Metric</footprint>
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">Forge1284:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <libsource lib="Forge1284" part="C_V_rev" description="Non-polarized capacitor"/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>531f6e80-529c-5244-ac87-f48effdf131c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>RCLAMP0521P-N</value>
+      <footprint>Forge1284:DFN1006-2</footprint>
+      <description>Diode</description>
+      <fields>
+        <field name="LCSC">C5380329</field>
+        <field name="Footprint">Forge1284:DFN1006-2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+      </fields>
+      <libsource lib="Forge1284" part="TVS_v" description="Diode"/>
+      <property name="LCSC" value="C5380329"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b77c540-8c5b-5d70-85e8-688f5b8395a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>RCLAMP0521P-N</value>
+      <footprint>Forge1284:DFN1006-2</footprint>
+      <description>Diode</description>
+      <fields>
+        <field name="LCSC">C5380329</field>
+        <field name="Footprint">Forge1284:DFN1006-2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+      </fields>
+      <libsource lib="Forge1284" part="TVS_v" description="Diode"/>
+      <property name="LCSC" value="C5380329"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0b99053-fe97-537c-bbf0-b71031e03811</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>LL4148</value>
+      <footprint>Forge1284:D_MiniMELF</footprint>
+      <description>Diode</description>
+      <fields>
+        <field name="LCSC">C9808</field>
+        <field name="Footprint">Forge1284:D_MiniMELF</field>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+      </fields>
+      <libsource lib="Forge1284" part="D_V" description="Diode"/>
+      <property name="LCSC" value="C9808"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c330ec75-893a-59d7-803d-6dc3ca4ad805</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>LL4148</value>
+      <footprint>Forge1284:D_MiniMELF</footprint>
+      <description>Diode</description>
+      <fields>
+        <field name="LCSC">C9808</field>
+        <field name="Footprint">Forge1284:D_MiniMELF</field>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+      </fields>
+      <libsource lib="Forge1284" part="D_V" description="Diode"/>
+      <property name="LCSC" value="C9808"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b59cda5c-9cb8-5e60-aa92-0664a32e8c2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>Power red</value>
+      <footprint>Forge1284:LED_0603_1608Metric</footprint>
+      <description>Indicator LED</description>
+      <fields>
+        <field name="LCSC">C7496820</field>
+        <field name="Footprint">Forge1284:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Indicator LED</field>
+      </fields>
+      <libsource lib="Forge1284" part="LED_V_rev" description="Indicator LED"/>
+      <property name="LCSC" value="C7496820"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50e93daf-db43-5ee9-bfb7-33aa2a756d92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FB1">
+      <value>100R @ 100MHz</value>
+      <footprint>Forge1284:L_0805_2012Metric</footprint>
+      <description>Ferrite bead</description>
+      <fields>
+        <field name="LCSC">C1015</field>
+        <field name="Footprint">Forge1284:L_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ferrite bead</field>
+      </fields>
+      <libsource lib="Forge1284" part="FB_H" description="Ferrite bead"/>
+      <property name="LCSC" value="C1015"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>82c8b354-b055-5334-86fe-489f472dd8d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>TYPE-C-31-M-12</value>
+      <footprint>Forge1284:HRO_TYPE-C-31-M-12</footprint>
+      <description>HRO Type-C receptacle, USB 2.0</description>
+      <fields>
+        <field name="LCSC">C165948</field>
+        <field name="Footprint">Forge1284:HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet"/>
+        <field name="Description">HRO Type-C receptacle, USB 2.0</field>
+      </fields>
+      <libsource lib="Forge1284" part="USB_C_16" description="HRO Type-C receptacle, USB 2.0"/>
+      <property name="LCSC" value="C165948"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e94da06-e32e-576d-8ffc-50cf47214c3f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>AVR ISP</value>
+      <footprint>Forge1284:ISP_2x03_Vertical_SMD</footprint>
+      <description>AVR 6-pin ISP header</description>
+      <fields>
+        <field name="LCSC">C192301</field>
+        <field name="Footprint">Forge1284:ISP_2x03_Vertical_SMD</field>
+        <field name="Datasheet"/>
+        <field name="Description">AVR 6-pin ISP header</field>
+      </fields>
+      <libsource lib="Forge1284" part="AVR_ISP_2x03" description="AVR 6-pin ISP header"/>
+      <property name="LCSC" value="C192301"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99e5057a-cea8-550a-8cb7-ab4ff71923f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4d9f08c-4ccc-5c22-ad1a-f060e1737c6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>52795e13-a9b3-5290-8cbe-544fcf528ddc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7884f69a-ae9a-5b59-b10d-cc25b5d06ab8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8cde497b-dc4d-55c6-9662-782d4143dc60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28b489f1-322b-5d40-bcdc-d4c36de498ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23c93c30-29d6-57bd-9a60-33c522dffb1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c6849fc-d2dc-5d8b-a49b-e72cf5c5e923</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>Socket 1x04</value>
+      <footprint>Forge1284:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="LCSC">C2718488</field>
+        <field name="Footprint">Forge1284:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <libsource lib="Forge1284" part="Socket_1x04" description="Vertical socket, 2.54 mm pitch"/>
+      <property name="LCSC" value="C2718488"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be1773a2-e399-57e4-8e52-d20605449696</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>2N7002K</value>
+      <footprint>Forge1284:SOT-23</footprint>
+      <description>N-channel MOSFET, G S D</description>
+      <fields>
+        <field name="LCSC">C2926144</field>
+        <field name="Footprint">Forge1284:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">N-channel MOSFET, G S D</field>
+      </fields>
+      <libsource lib="Forge1284" part="2N7002K" description="N-channel MOSFET, G S D"/>
+      <property name="LCSC" value="C2926144"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f6e4376-7e91-5875-b693-2ecfeebe9d40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>2N7002K</value>
+      <footprint>Forge1284:SOT-23</footprint>
+      <description>N-channel MOSFET, G S D</description>
+      <fields>
+        <field name="LCSC">C2926144</field>
+        <field name="Footprint">Forge1284:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">N-channel MOSFET, G S D</field>
+      </fields>
+      <libsource lib="Forge1284" part="2N7002K" description="N-channel MOSFET, G S D"/>
+      <property name="LCSC" value="C2926144"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15f3097d-6b66-5378-a835-ef50c8cc4021</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>2N7002K</value>
+      <footprint>Forge1284:SOT-23</footprint>
+      <description>N-channel MOSFET, G S D</description>
+      <fields>
+        <field name="LCSC">C2926144</field>
+        <field name="Footprint">Forge1284:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">N-channel MOSFET, G S D</field>
+      </fields>
+      <libsource lib="Forge1284" part="2N7002K" description="N-channel MOSFET, G S D"/>
+      <property name="LCSC" value="C2926144"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae05864e-04de-5a92-8dcc-25d09aa87f05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>2N7002K</value>
+      <footprint>Forge1284:SOT-23</footprint>
+      <description>N-channel MOSFET, G S D</description>
+      <fields>
+        <field name="LCSC">C2926144</field>
+        <field name="Footprint">Forge1284:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">N-channel MOSFET, G S D</field>
+      </fields>
+      <libsource lib="Forge1284" part="2N7002K" description="N-channel MOSFET, G S D"/>
+      <property name="LCSC" value="C2926144"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8130b6bf-8935-5c8d-ab99-bd3d224457ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>4k7</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C23162</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C23162"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>395bdcd6-3491-5796-9cc9-e204e28a57de</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>330R</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C23138</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C23138"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37272382-2195-5e7f-a4fb-6bd2c86c96fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>4k7</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C23162</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C23162"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ddceac1-8e68-5bc3-a122-a16620b5f903</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>330R</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C23138</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C23138"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac1aa0c6-ff6e-5aef-a417-52f3e34c1c8a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>1k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C176132</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C176132"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96ee5d6e-0001-5dc7-ae81-85f508475231</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C176132</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C176132"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae65f576-75ec-5081-94ee-951384d47a1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>47k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C25819</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_V" description="Resistor"/>
+      <property name="LCSC" value="C25819"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ee813d1-07f5-52b4-ae7d-e8ffa6672cb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>1k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C176132</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_V" description="Resistor"/>
+      <property name="LCSC" value="C176132"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb518a7d-af26-5c0c-a070-70bf2693435e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>330R</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C23138</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C23138"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d27e786b-0e91-536e-8d0f-ba3ddbfafa0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>47k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C25819</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_V" description="Resistor"/>
+      <property name="LCSC" value="C25819"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea493e1e-7a0e-547e-84e9-1f564da93493</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_V" description="Resistor"/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4898717-ac2f-5a9a-905f-c5d5e97bb4ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_V" description="Resistor"/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be066b41-dd39-5908-9bfc-3e6a4e47c68f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>10k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_V" description="Resistor"/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd9fa752-4a47-5c12-9a7e-f76f15690dd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>1k</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C176132</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_H" description="Resistor"/>
+      <property name="LCSC" value="C176132"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>142eab31-d80a-5df8-a769-7c899821e099</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>3k3</value>
+      <footprint>Forge1284:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C22978</field>
+        <field name="Footprint">Forge1284:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Forge1284" part="R_V" description="Resistor"/>
+      <property name="LCSC" value="C22978"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13248c40-6478-52ab-a3fe-70177b8b2fe0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>RESET</value>
+      <footprint>Forge1284:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <description>Normally open momentary switch</description>
+      <fields>
+        <field name="LCSC">C318884</field>
+        <field name="Footprint">Forge1284:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet"/>
+        <field name="Description">Normally open momentary switch</field>
+      </fields>
+      <libsource lib="Forge1284" part="SW_V" description="Normally open momentary switch"/>
+      <property name="LCSC" value="C318884"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13ed3551-d322-566e-9d7f-a5a0a8db5bc9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ATmega1284P-AU</value>
+      <footprint>Forge1284:TQFP-44_10x10mm_P0.8mm</footprint>
+      <datasheet>https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42719-ATmega1284P_Datasheet.pdf</datasheet>
+      <description>8-bit AVR, TQFP-44</description>
+      <fields>
+        <field name="LCSC">BIN</field>
+        <field name="Footprint">Forge1284:TQFP-44_10x10mm_P0.8mm</field>
+        <field name="Datasheet">https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42719-ATmega1284P_Datasheet.pdf</field>
+        <field name="Description">8-bit AVR, TQFP-44</field>
+      </fields>
+      <libsource lib="Forge1284" part="ATmega1284P-AU" description="8-bit AVR, TQFP-44"/>
+      <property name="LCSC" value="BIN"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f52c3af2-88c2-5043-ba18-5e81a8b6cc88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="17"/>
+            <pin num="38"/>
+            <pin num="27"/>
+            <pin num="29"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="6"/>
+            <pin num="18"/>
+            <pin num="28"/>
+            <pin num="39"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="33"/>
+            <pin num="32"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>CH340C</value>
+      <footprint>Forge1284:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <datasheet>https://datasheet.lcsc.com/datasheet/pdf/e2f14e51aaa60c793f1f0cbc8a5d5faa.pdf?productCode=C84681</datasheet>
+      <description>WCH CH340C, USB full-speed to UART</description>
+      <fields>
+        <field name="LCSC">C84681</field>
+        <field name="Footprint">Forge1284:SOIC-16_3.9x9.9mm_P1.27mm</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/datasheet/pdf/e2f14e51aaa60c793f1f0cbc8a5d5faa.pdf?productCode=C84681</field>
+        <field name="Description">WCH CH340C, USB full-speed to UART</field>
+      </fields>
+      <libsource lib="Forge1284" part="CH340C" description="WCH CH340C, USB full-speed to UART"/>
+      <property name="LCSC" value="C84681"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20cbb380-ce93-51af-83f3-0a999c15415c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="16"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="15"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X1">
+      <value>16 MHz</value>
+      <footprint>Forge1284:Crystal_SMD_3225-4Pin_3.2x2.5mm</footprint>
+      <description>4-pad passive crystal, grounded case</description>
+      <fields>
+        <field name="LCSC">C13738</field>
+        <field name="Footprint">Forge1284:Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">4-pad passive crystal, grounded case</field>
+      </fields>
+      <libsource lib="Forge1284" part="Crystal_4P" description="4-pad passive crystal, grounded case"/>
+      <property name="LCSC" value="C13738"/>
+      <property name="Sheetname" value="Forge1284"/>
+      <property name="Sheetfile" value="Forge1284.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36b6b758-6c54-54d1-8c0e-cd7722db4ffe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Forge1284" part="2N7002K">
+      <description>N-channel MOSFET, G S D</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">2N7002K</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">N-channel MOSFET, G S D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="ATmega1284P-AU">
+      <description>8-bit AVR, TQFP-44</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ATmega1284P-AU</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">8-bit AVR, TQFP-44</field>
+      </fields>
+      <pins>
+        <pin num="1" name="PB5/MOSI/D5" type="bidirectional"/>
+        <pin num="2" name="PB6/MISO/D6" type="bidirectional"/>
+        <pin num="3" name="PB7/SCK/D7" type="bidirectional"/>
+        <pin num="4" name="RESET#" type="input"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="XTAL2" type="output"/>
+        <pin num="8" name="XTAL1" type="input"/>
+        <pin num="9" name="PD0/RXD0/D8" type="bidirectional"/>
+        <pin num="10" name="PD1/TXD0/D9" type="bidirectional"/>
+        <pin num="11" name="D10/PD2/RXD1" type="bidirectional"/>
+        <pin num="12" name="D11/PD3/TXD1" type="bidirectional"/>
+        <pin num="13" name="D12/PD4/OC1B" type="bidirectional"/>
+        <pin num="14" name="D13/PD5/OC1A" type="bidirectional"/>
+        <pin num="15" name="D14/PD6/OC2B" type="bidirectional"/>
+        <pin num="16" name="D15/PD7/OC2A" type="bidirectional"/>
+        <pin num="17" name="VCC" type="power_in"/>
+        <pin num="18" name="GND" type="power_in"/>
+        <pin num="19" name="D16/PC0/SCL" type="bidirectional"/>
+        <pin num="20" name="D17/PC1/SDA" type="bidirectional"/>
+        <pin num="21" name="D18/PC2/TCK" type="bidirectional"/>
+        <pin num="22" name="D19/PC3/TMS" type="bidirectional"/>
+        <pin num="23" name="D20/PC4/TDO" type="bidirectional"/>
+        <pin num="24" name="D21/PC5/TDI" type="bidirectional"/>
+        <pin num="25" name="D22/PC6/TOSC1" type="bidirectional"/>
+        <pin num="26" name="D23/PC7/TOSC2" type="bidirectional"/>
+        <pin num="27" name="AVCC" type="passive"/>
+        <pin num="28" name="GND" type="power_in"/>
+        <pin num="29" name="AREF" type="passive"/>
+        <pin num="30" name="D31/A7/PA7" type="bidirectional"/>
+        <pin num="31" name="D30/A6/PA6" type="bidirectional"/>
+        <pin num="32" name="D29/A5/PA5" type="bidirectional"/>
+        <pin num="33" name="D28/A4/PA4" type="bidirectional"/>
+        <pin num="34" name="D27/A3/PA3" type="bidirectional"/>
+        <pin num="35" name="D26/A2/PA2" type="bidirectional"/>
+        <pin num="36" name="D25/A1/PA1" type="bidirectional"/>
+        <pin num="37" name="D24/A0/PA0" type="bidirectional"/>
+        <pin num="38" name="VCC" type="power_in"/>
+        <pin num="39" name="GND" type="power_in"/>
+        <pin num="40" name="D0/PB0/T0" type="bidirectional"/>
+        <pin num="41" name="D1/PB1/T1" type="bidirectional"/>
+        <pin num="42" name="D2/PB2/INT2" type="bidirectional"/>
+        <pin num="43" name="D3/PB3/OC0A" type="bidirectional"/>
+        <pin num="44" name="D4/PB4/SS" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="AVR_ISP_2x03">
+      <description>AVR 6-pin ISP header</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AVR_ISP_2x03</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">AVR 6-pin ISP header</field>
+      </fields>
+      <pins>
+        <pin num="1" name="MISO" type="passive"/>
+        <pin num="2" name="VTREF" type="passive"/>
+        <pin num="3" name="SCK" type="passive"/>
+        <pin num="4" name="MOSI" type="passive"/>
+        <pin num="5" name="RESET" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="CH340C">
+      <description>WCH CH340C, USB full-speed to UART</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CH340C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">WCH CH340C, USB full-speed to UART</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="TXD" type="output"/>
+        <pin num="3" name="RXD" type="input"/>
+        <pin num="4" name="V3" type="power_out"/>
+        <pin num="5" name="UD+" type="bidirectional"/>
+        <pin num="6" name="UD-" type="bidirectional"/>
+        <pin num="7" name="NC" type="passive"/>
+        <pin num="8" name="OUT#" type="output"/>
+        <pin num="9" name="CTS#" type="input"/>
+        <pin num="10" name="DSR#" type="input"/>
+        <pin num="11" name="RI#" type="input"/>
+        <pin num="12" name="DCD#" type="input"/>
+        <pin num="13" name="DTR#" type="output"/>
+        <pin num="14" name="RTS#" type="output"/>
+        <pin num="15" name="R232" type="input"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="C_H">
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="C_V">
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="C_V_rev">
+      <description>Non-polarized capacitor</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_V_rev</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="Crystal_4P">
+      <description>4-pad passive crystal, grounded case</description>
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">Crystal_4P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">4-pad passive crystal, grounded case</field>
+      </fields>
+      <pins>
+        <pin num="1" name="X" type="passive"/>
+        <pin num="2" name="CASE" type="passive"/>
+        <pin num="3" name="Y" type="passive"/>
+        <pin num="4" name="CASE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="D_V">
+      <description>Diode</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="FB_H">
+      <description>Ferrite bead</description>
+      <fields>
+        <field name="Reference">FB</field>
+        <field name="Value">FB_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Ferrite bead</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="LED_V_rev">
+      <description>Indicator LED</description>
+      <fields>
+        <field name="Reference">LED</field>
+        <field name="Value">LED_V_rev</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Indicator LED</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="R_H">
+      <description>Resistor</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="R_V">
+      <description>Resistor</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="SW_V">
+      <description>Normally open momentary switch</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Normally open momentary switch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="Socket_1x04">
+      <description>Vertical socket, 2.54 mm pitch</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Socket_1x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Vertical socket, 2.54 mm pitch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="TVS_v">
+      <description>Diode</description>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS_v</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Forge1284" part="USB_C_16">
+      <description>HRO Type-C receptacle, USB 2.0</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_16</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">HRO Type-C receptacle, USB 2.0</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="power_out"/>
+        <pin num="A4" name="VBUS" type="power_out"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Forge1284">
+      <uri>${KIPRJMOD}/Forge1284.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+5V" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="FB1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="power_out"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="VCC_17" pintype="power_in"/>
+      <node ref="U1" pin="38" pinfunction="VCC_38" pintype="power_in"/>
+      <node ref="U1" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U2" pin="16" pinfunction="VCC_16" pintype="power_in"/>
+    </net>
+    <net code="2" name="/AREF" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="AREF_29" pintype="passive"/>
+    </net>
+    <net code="3" name="/AVCC" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="FB1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="AVCC_27" pintype="passive"/>
+    </net>
+    <net code="4" name="/BR_RX" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="RXD_3" pintype="input"/>
+    </net>
+    <net code="5" name="/BR_TX" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="TXD_2" pintype="output"/>
+    </net>
+    <net code="6" name="/CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/CC1_R" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/CC2_R" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="/DTR_N" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U2" pin="13" pinfunction="DTR#_13" pintype="output"/>
+    </net>
+    <net code="11" name="/EDGE" class="Default">
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="power_out"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="GND_18" pintype="power_in"/>
+      <node ref="U1" pin="28" pinfunction="GND_28" pintype="power_in"/>
+      <node ref="U1" pin="39" pinfunction="GND_39" pintype="power_in"/>
+      <node ref="U1" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U2" pin="15" pinfunction="R232_15" pintype="input"/>
+      <node ref="X1" pin="2" pinfunction="CASE_2" pintype="passive"/>
+      <node ref="X1" pin="4" pinfunction="CASE_4" pintype="passive"/>
+    </net>
+    <net code="13" name="/ISP_INV" class="Default">
+      <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q4" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="/ISP_MISO" class="Default">
+      <node ref="J2" pin="1" pinfunction="MISO_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="PB6/MISO/D6_2" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/ISP_MOSI" class="Default">
+      <node ref="J2" pin="4" pinfunction="MOSI_4" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="PB5/MOSI/D5_1" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/ISP_RST_N" class="Default">
+      <node ref="J2" pin="5" pinfunction="RESET_5" pintype="passive"/>
+      <node ref="Q3" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="/ISP_SCK" class="Default">
+      <node ref="J2" pin="3" pinfunction="SCK_3" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="PB7/SCK/D7_3" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/LED_A" class="Default">
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="19" name="/MID" class="Default">
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/PA0" class="Default">
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="D24/A0/PA0_37" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/PA1" class="Default">
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="D25/A1/PA1_36" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/PA2" class="Default">
+      <node ref="J5" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="D26/A2/PA2_35" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/PA3" class="Default">
+      <node ref="J5" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="D27/A3/PA3_34" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/PA4" class="Default">
+      <node ref="J6" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="D28/A4/PA4_33" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/PA5" class="Default">
+      <node ref="J6" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="D29/A5/PA5_32" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/PA6" class="Default">
+      <node ref="J6" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="D30/A6/PA6_31" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/PA7" class="Default">
+      <node ref="J6" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="D31/A7/PA7_30" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/PB0" class="Default">
+      <node ref="J4" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="D0/PB0/T0_40" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/PB1" class="Default">
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="D1/PB1/T1_41" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/PB2" class="Default">
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="42" pinfunction="D2/PB2/INT2_42" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/PB3" class="Default">
+      <node ref="J3" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="43" pinfunction="D3/PB3/OC0A_43" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="/PB4" class="Default">
+      <node ref="J3" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="44" pinfunction="D4/PB4/SS_44" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="/PC0" class="Default">
+      <node ref="J9" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="D16/PC0/SCL_19" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="/PC1" class="Default">
+      <node ref="J9" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="D17/PC1/SDA_20" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/PC2" class="Default">
+      <node ref="J9" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="D18/PC2/TCK_21" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="/PC3" class="Default">
+      <node ref="J9" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="D19/PC3/TMS_22" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="/PC4" class="Default">
+      <node ref="J10" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="D20/PC4/TDO_23" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="/PC5" class="Default">
+      <node ref="J10" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="D21/PC5/TDI_24" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="/PC6" class="Default">
+      <node ref="J10" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="D22/PC6/TOSC1_25" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="/PC7" class="Default">
+      <node ref="J10" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="D23/PC7/TOSC2_26" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="/PD2" class="Default">
+      <node ref="J7" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="D10/PD2/RXD1_11" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="/PD3" class="Default">
+      <node ref="J7" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="D11/PD3/TXD1_12" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="/PD4" class="Default">
+      <node ref="J8" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="D12/PD4/OC1B_13" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="/PD5" class="Default">
+      <node ref="J8" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="D13/PD5/OC1A_14" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="/PD6" class="Default">
+      <node ref="J8" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="D14/PD6/OC2B_15" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="/PD7" class="Default">
+      <node ref="J8" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="D15/PD7/OC2A_16" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="/PULSE" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="48" name="/RESET_N" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="RESET#_4" pintype="input"/>
+    </net>
+    <net code="49" name="/RXD0" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="PD0/RXD0/D8_9" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="/TRIG" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="51" name="/TXD0" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PD1/TXD0/D9_10" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="/USB_DM" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="UD-_6" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="/USB_DP" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="UD+_5" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="/V3" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="V3_4" pintype="power_out"/>
+    </net>
+    <net code="55" name="/VTREF" class="Default">
+      <node ref="J2" pin="2" pinfunction="VTREF_2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+    </net>
+    <net code="56" name="/XTAL1" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="XTAL1_8" pintype="input"/>
+      <node ref="X1" pin="3" pinfunction="Y_3" pintype="passive"/>
+    </net>
+    <net code="57" name="/XTAL2" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="XTAL2_7" pintype="output"/>
+      <node ref="X1" pin="1" pinfunction="X_1" pintype="passive"/>
+    </net>
+    <net code="58" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U2-CTS#-Pad9)" class="Default">
+      <node ref="U2" pin="9" pinfunction="CTS#_9" pintype="input+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U2-DCD#-Pad12)" class="Default">
+      <node ref="U2" pin="12" pinfunction="DCD#_12" pintype="input+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U2-DSR#-Pad10)" class="Default">
+      <node ref="U2" pin="10" pinfunction="DSR#_10" pintype="input+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U2-NC-Pad7)" class="Default">
+      <node ref="U2" pin="7" pinfunction="NC_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U2-OUT#-Pad8)" class="Default">
+      <node ref="U2" pin="8" pinfunction="OUT#_8" pintype="output+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U2-RI#-Pad11)" class="Default">
+      <node ref="U2" pin="11" pinfunction="RI#_11" pintype="input+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U2-RTS#-Pad14)" class="Default">
+      <node ref="U2" pin="14" pinfunction="RTS#_14" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>
